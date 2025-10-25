@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: navy;
+}
+.logo img {
+    width: 70px;
+    margin-left: 20px;
+    border-radius: 50%;
+}
+.hero-text{
+    color: white;
+    width: 80%;
+    margin: auto;
+    font-size: larger;
+    font-weight: 900;
+    text-align: center;
+}
+

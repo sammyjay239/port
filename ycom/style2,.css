@@ -1,0 +1,283 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+.first-nav{
+    background-color: #ff6600;
+    padding: 10px;
+    color: white;
+}
+.nav1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    margin: auto;
+}
+.nav1 button{
+    background-color: white;
+    color: #ff6600;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+}
+.nav1 a{
+    color: #fb651e;
+    text-decoration: none;
+}
+header{
+    background-color: #f5f5ee;
+    border: 2px solid black;
+    border: none;
+    gap: 1em;
+    width: 100%;
+    height: 20vh;
+    text-align: center;
+ /* display: flex; */
+    /* position: relative  ; */
+    
+    
+
+}
+.logo{
+    width: 10px;
+}
+nav{
+    border: 4px solid green;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:100% ;
+    margin:auto;
+    padding: 10px;
+    border:none
+} 
+.left-side{
+    display: flex;
+    gap: 1em;
+    align-items: center;
+}
+.left-side .menu-list{
+    display: flex;
+    gap: 2em;
+}
+.right-side{
+    display: flex;
+    gap: 5em;
+    align-items: center;
+}
+
+.menu-list li {
+    list-style-type: none;
+}
+.menu-list li a{
+    text-decoration: none;
+    color: #222222;
+    font-size: 13.5px;
+}
+.right-side button{
+    padding: 9px 18px;
+    background-color: #fb651e;
+    border: none;
+    border-radius: 5px;
+}
+.right-side button a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 800;
+}
+
+.hero-section{
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-color:white;
+    width: 100%;
+    height: 392px;
+}
+.hero-img{
+    position: absolute;
+    left: 60%;
+    top: 5% ;
+
+}
+.hero-text{
+    align-items: end;
+    margin-left: 100px;
+    margin-top: 100px;
+    
+}
+.hero-text h1{
+    font-size: 60px;
+    font-weight: 600;
+    font-family: "Avenir", sans-serif;
+    color: #fb651e;
+    
+}
+.hero-btn{
+    padding:20px 60px ;
+    background-color: #fb651e;
+    border: none;
+    border-radius: 9px;
+    text-align: center;
+    margin-bottom: 200px;
+    justify-content: center;
+    
+}
+.hero-btn a{
+    text-decoration: none;
+    color: white;font-size: 20px;
+
+}
+
+
+.hero-text p{
+    margin-bottom: 20px;
+    font-family: "Avenir", sans-serif;
+    font-size: 1.4em;
+}
+.fund{
+    align-items: center;
+    justify-content: space-between;
+    font-size: 150%;
+    font-weight: 200;
+    color: #fb651e;
+    border:2px solid black;
+    border-radius: 5px;
+    background-color:#f5f5ee;
+    border: 100px;
+    background-color: #f5f5ee;
+    left: 200px;
+    margin-left: 10%;
+    z-index: 2;
+    margin-bottom:250px;
+    
+}
+.value{
+    align-items:center ; 
+    justify-content: space-between;
+    font-size: 150%;
+    font-weight: 200;
+    color: #fb651e;
+    border:2px solid black;
+    border-radius: 5px;
+    border: 100px;
+    background-color: #f5f5ee;
+    left: 200px;
+    margin-left: -15%;
+    z-index: 2;
+    margin-bottom:20px;
+}
+.grid{
+    padding: 50px 150px;
+    background-color: #f5f5ee;
+    display:grid;
+    justify-content: center;
+    align-items: center;
+    
+}
+.yc-grid{
+    padding: 5px 10px;
+    border: thin solid black;
+    border: none;
+    text-align: center;
+    
+}
+.yc-grid h1{
+    font-size: 2em;
+    margin-bottom: 50px;
+    
+}
+.card-grid{
+    padding: 5px;
+    display: grid;
+    justify-content: space-evenly;
+    border: thin solid green;
+    border: none;
+    gap: 2em;
+}
+.image-grid{
+    display: grid;
+    justify-content: space-evenly;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 2em;
+
+    
+}
+.card{
+    display: flex;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    justify-content: center;
+    align-self: center;
+}
+.card img{
+    width: 80px;
+}
+
+    
+
+.card p{
+    font-size: 2em;
+    font-weight: 500;
+}
+.about-us{
+    background-color: #ffff;
+    text-align: center;
+}
+.about-header{
+    width: 40%;
+    margin: auto;
+    padding: 10px;
+    
+}
+.about-header h1{
+    padding: 50px 0;
+    font-size: 2rem;
+
+}
+.about-card{
+    display: flex;
+    width: 80%;
+    margin: auto;
+    padding-bottom: 60px;
+}
+.about-card .a-card{
+    border-left: 5px solid#fb651e;
+}
+.a-card p{
+    font-size: 1.2rem;
+    padding: 15px;
+    text-align: start;
+    width: 70%;
+}.yt-video{
+    background-color: #f5f5ee;
+    padding: bottom 60px;
+    text-align: center; 
+}
+.yt-header{
+    padding: 60px;
+    text-align: center;
+}
+.yt-video yt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.yt-header h1{
+    font-size: 2rem;
+}
+.yc-blog{
+    background-color: #fff;
+    padding-bottom: 60px;
+}
+.yc-blog .blog-header{
+    text-align: center;
+    padding: 50px;
+    width: 50%;
+    margin: auto;
+}
